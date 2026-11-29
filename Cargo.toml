@@ -12,4 +12,8 @@ members = [
 version = "0.1.0"
 edition = "2024"
 license = "MIT"
-rust-version = "1.85"
+rust-version = "1.100"
+
+
+[workspace.dependencies]
+ruui = { path = "crates/framework/ruui", version = "0.1.0" }
