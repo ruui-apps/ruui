@@ -4,7 +4,8 @@ resolver = "3"
 members = [
     "crates/framework/*",
     "crates/platforms/*",
-    "crates/tooling/*"
+    "crates/tooling/*",
+    "examples/*",
 ]
 
 [workspace.package]
