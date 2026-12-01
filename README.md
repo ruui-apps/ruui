@@ -61,3 +61,6 @@ Make sure that xcode is installed. Running `xcode-select --install` Should state
 ### Mobile
 
 ### Wearable
+
+### Debugging Macros For Dev
+https://github.com/dtolnay/cargo-expand

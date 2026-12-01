@@ -154,6 +154,13 @@ name = "ruui-core"
 version = "0.1.0"
 
 [[package]]
+name = "ruui-example-counter"
+version = "0.1.0"
+dependencies = [
+ "ruui",
+]
+
+[[package]]
 name = "ruui-ios-swiftui"
 version = "0.1.0"
 
