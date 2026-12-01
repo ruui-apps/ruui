@@ -1,7 +1,8 @@
 // TODO try to get this as close as possible to being implemented and efficiently update
+use ruui::prelude::*;
+
 
 // TODO make the macro for components first the view! one can come after
-//  also needs to be marked to allow non snake case or push towards PascalCase
 #[component]
 fn App() -> impl View {
     let counter = signal(0);

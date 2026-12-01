@@ -20,9 +20,20 @@ I have been asked why not just use AI, you'll save a lot of time. And while I wo
 the whole point of this project is to make it as human friendly as possible rather than vibe coding something that works.
 I think there are a lot of basic apps that really don't need AI to be made, but nowadays the barrier to entry in a lot of projects can very quickly get overwhelming.
 
+## Main goals during development
+While this is still super early days I will try to keep the syntax for the `view!` macro as stable as possible.
+The underlying components on the other hand may change a lot if I find better ways to efficiently handle them
+or handle them in a more expandable way. I have a few small apps in mind I plan to use as test cases which I will link
+and keep open source for the most part though if you have any test cases you'd like to see in the examples folder please let me know.
+
 ## Raising Issues
 Never be afraid to open a ticket asking for help, if you can't find something in the documentation (once its made) then either it's possibly not documented, or could be made clearer as to where it is.
 Please outline where you have tried to look and what info you need and this can open the door to some proper discussion on what we can do better!
+
+## Documentation
+Need to see what the best practices are for documentation. For now just adding // and //! comments.
+Though will look through adding documentation and hopefully tie it into a documentation page hosted with docusaurus or something.
+
 
 ## Project Structure
 The repository is a Cargo workspace organized around a platform-independent UI
@@ -64,3 +75,8 @@ Make sure that xcode is installed. Running `xcode-select --install` Should state
 
 ### Debugging Macros For Dev
 https://github.com/dtolnay/cargo-expand
+
+Example usage
+```bash
+cargo expand -p ruui-example-counter --bin ruui-example-counter
+```

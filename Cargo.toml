@@ -14,6 +14,6 @@ edition = "2024"
 license = "MIT"
 rust-version = "1.100"
 
-
 [workspace.dependencies]
 ruui = { path = "crates/framework/ruui", version = "0.1.0" }
+ruui-macros = { path = "crates/framework/ruui-macros", version = "0.1.0" }
