@@ -4,11 +4,17 @@ resolver = "3"
 members = [
     "crates/framework/*",
     "crates/platforms/*",
-    "crates/tooling/*"
+    "crates/tooling/*",
+    "examples/*",
 ]
 
 [workspace.package]
 version = "0.1.0"
 edition = "2024"
 license = "MIT"
-rust-version = "1.85"
+rust-version = "1.100"
+
+[workspace.dependencies]
+ruui = { path = "crates/framework/ruui", version = "0.1.0" }
+ruui-macros = { path = "crates/framework/ruui-macros", version = "0.1.0" }
+ruui-core = { path = "crates/framework/ruui-core", version = "0.1.0" }
