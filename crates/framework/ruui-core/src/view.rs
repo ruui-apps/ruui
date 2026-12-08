@@ -43,12 +43,14 @@ pub trait View {
 }
 
 pub struct Window {
-    child: Node,
+    child: Option<Node>,
 }
 
 impl Window {
-    pub fn new(child: Node) -> Self {
-        Self { child }
+    pub fn new() -> Self {
+        Self {
+            child: None
+        }
     }
 }
 

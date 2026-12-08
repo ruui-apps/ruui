@@ -138,6 +138,7 @@ dependencies = [
 name = "ruui"
 version = "0.1.0"
 dependencies = [
+ "ruui-core",
  "ruui-macros",
 ]
 
