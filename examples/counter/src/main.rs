@@ -9,6 +9,7 @@ fn App() -> impl View {
 
     // Starter/alternative. Macro should convert to this.
     Window::new()
+        .title("RUUI Counter")
         // .title("RUUI Counter")
         // .width(500)
         // .height(300)

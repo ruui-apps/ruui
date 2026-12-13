@@ -5,10 +5,10 @@
 //! https://docs.rs/syn/latest/syn/#example-of-a-derive-macro
 //! https://docs.rs/quote/latest/quote/#example
 //!
-use proc_macro::{Span, TokenStream};
+use proc_macro::TokenStream;
 use proc_macro2::TokenStream as TokenStream2;
 use quote::quote;
-use syn::{parse_macro_input, Error, ItemFn};
+use syn::{Error, ItemFn, parse_macro_input};
 
 #[proc_macro_attribute]
 pub fn component(attr: TokenStream, item: TokenStream) -> TokenStream {

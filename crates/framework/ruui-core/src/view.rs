@@ -47,6 +47,12 @@ pub struct Window {
 }
 
 impl Window {
+    pub fn title(&self, title: &str) -> &Window {
+        self
+    }
+}
+
+impl Window {
     pub fn new() -> Self {
         Self {
             child: None
