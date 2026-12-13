@@ -6,3 +6,5 @@ license.workspace = true
 rust-version.workspace = true
 
 [dependencies]
+ruui-macros.workspace = true
+ruui-core.workspace = true
